@@ -1,0 +1,14 @@
+C:\Users\Suliman\Desktop\IPG203\bin\Debug\net9.0\IPG203.exe
+C:\Users\Suliman\Desktop\IPG203\bin\Debug\net9.0\IPG203.deps.json
+C:\Users\Suliman\Desktop\IPG203\bin\Debug\net9.0\IPG203.runtimeconfig.json
+C:\Users\Suliman\Desktop\IPG203\bin\Debug\net9.0\IPG203.dll
+C:\Users\Suliman\Desktop\IPG203\bin\Debug\net9.0\IPG203.pdb
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.AssemblyInfoInputs.cache
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.AssemblyInfo.cs
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.csproj.CoreCompileInputs.cache
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.dll
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\refint\IPG203.dll
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.pdb
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\IPG203.genruntimeconfig.cache
+C:\Users\Suliman\Desktop\IPG203\obj\Debug\net9.0\ref\IPG203.dll
